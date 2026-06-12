@@ -18,6 +18,9 @@
       "predictiveBackGestureEnabled": false,
       "package": "com.anonymous.TAS"
     },
-    "web": {}
+    "web": {},
+    "plugins": [
+      "expo-font"
+    ]
   }
 }
